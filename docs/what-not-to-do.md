@@ -5,7 +5,7 @@ nav_order: 8
 
 # What Not to Do
 
-Avoid these common mistakes
+Avoid these common mistakes.
 {: .fs-6 .fw-300 }
 
 ## Do not use modern imagery to erase historical evidence.
