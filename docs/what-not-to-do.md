@@ -4,7 +4,9 @@ nav_order: 8
 ---
 
 # What Not to Do
-Avoid these common mistakes:
+
+Avoid these common mistakes
+{: .fs-6 .fw-300 }
 
 ## Do not use modern imagery to erase historical evidence.
 A cemetery that is difficult to see today may still be correctly represented on the historical map.
